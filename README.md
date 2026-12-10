@@ -64,4 +64,4 @@ Pirmais skripts izveido `tirs.csv`, ko izmanto otrais, tāpēc tie jāpalaiž š
 | Bāzes līnija (vienmēr `<=50K`) | 75,2 % |
 | Lēmumu koks (`max_depth=4`) | 84,1 % |
 
-Divas svarīgākās kolonnas ir `marital-status` un `capital-gain`. Sīkāk par to [rezultati.md](rezultati.md).(rezultatus apkopoju ar MI palidzibu)
+Divas svarīgākās kolonnas ir `marital-status` un `capital-gain`. Sīkāk par to [rezultati.md](rezultati.md).(rezultatus apkopoju ar MI palidzibu, ofc neskaitot pasvertejumu)
