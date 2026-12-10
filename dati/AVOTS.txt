@@ -1,0 +1,19 @@
+Datu kopa:            Adult (saukta arī "Census Income")
+Krātuve:              UCI Machine Learning Repository (University of California, Irvine)
+Datu kopas lapa:      https://archive.ics.uci.edu/dataset/2/adult
+Lejupielādētais fails: data.csv
+Lejupielādes saite:   https://archive.ics.uci.edu/static/public/2/data.csv
+Lejupielādes datums:  2026-12-10
+Autori:               Barry Becker, Ronny Kohavi (1996)
+DOI:                  10.24432/C5XW20
+Licence:              Creative Commons Attribution 4.0 International (CC BY 4.0)
+                      https://creativecommons.org/licenses/by/4.0/
+
+Piezīmes:
+- data.csv ir UCI oficiālā CSV versija (to lejupielādē arī UCI Python pakotne ucimlrepo).
+  Tajā UCI ir apvienojusi abus datu kopas sākotnējos failus: adult.data (pirmās 32 561 rindas)
+  un adult.test (pēdējās 16 281 rindas).
+- Fails mapē dati/ ir tieši tāds, kāds tika lejupielādēts, bez izmaiņām.
+  SHA-256: 26B38F8623766396E2BA0D1A235A283DB8ED993CC32BF32FC8AAB09708C3BDF2
+- Kolonnu apraksts ir datu kopas lapā sadaļā "Variables" un failā adult.names
+  (tas ir arhīvā https://archive.ics.uci.edu/static/public/2/adult.zip).
