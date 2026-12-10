@@ -122,8 +122,6 @@ Turklāt ES Mākslīgā intelekta akts cilvēku kredītspējas vērtēšanu uzsk
 
 ## Pašvērtējums
 
-> **Sagatave.** Pārraksti šos trīs teikumus savos vārdos un izdzēs šo piezīmi un iekavās esošos ieteikumus.
-
-1. **Kas izdevās:** … *(ieteikums: atklāt, ka datu kopa ir salikta no diviem failiem ar atšķirīgu pierakstu, un parādīt, cik rindu un kāpēc tika izmestas)*
-2. **Kas neizdevās:** … *(ieteikums: modelis atpazīst tikai pusi cilvēku ar `>50K`, un mazais koks neizmanto vecumu, stundas un profesiju)*
-3. **Ko nākamreiz darītu citādi:** … *(ieteikums: salīdzinātu vairākus koka dziļumus vai citu modeli un vērtētu ne tikai precizitāti, bet arī to, cik `>50K` cilvēku modelis atrod)*
+1. **Izdevās** atklāt, ka datu kopa ir salikta no diviem failiem ar atšķirīgu pierakstu (`?` un `NaN`, atbildes ar punktu un bez), to visu salabot un skriptā parādīt, cik rindu un kāpēc tika izmestas.
+2. **Neizdevās** uztaisīt modeli, kas labi atrod cilvēkus ar lieliem ienākumiem: tas atpazīst tikai 52 % no viņiem, un mazais 4 līmeņu koks vispār neizmanto vecumu, nostrādātās stundas un profesiju.
+3. **Nākamreiz** es salīdzinātu vairākus koka dziļumus vai citu modeli un vērtētu ne tikai precizitāti, bet arī to, cik cilvēku ar `>50K` modelis atrod, jo precizitāte vien rāda modeli labāku, nekā tas ir.
